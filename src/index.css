@@ -1,0 +1,278 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+/* ==================== MODERN BASE STYLES ==================== */
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: #ffffff;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  color: #282c3f;
+  line-height: 1.6;
+}
+
+/* ==================== MODERN TYPOGRAPHY ==================== */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  line-height: 1.3;
+  color: #282c3f;
+  letter-spacing: -0.01em;
+}
+
+/* ==================== MODERN BUTTON STYLES ==================== */
+.btn-primary {
+  background-color: #ff3f6c;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  font-weight: 500;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background-color: #e6395f;
+  transform: translateY(-1px);
+}
+
+.btn-primary:active {
+  transform: translateY(0);
+}
+
+.btn-secondary {
+  background-color: #03a685;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  font-weight: 500;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: all 0.2s ease;
+}
+
+.btn-secondary:hover {
+  background-color: #038f75;
+}
+
+.btn-outline {
+  border: 1px solid #e9e9ed;
+  color: #282c3f;
+  background: transparent;
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  font-weight: 500;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: all 0.2s ease;
+}
+
+.btn-outline:hover {
+  border-color: #282c3f;
+  background-color: #282c3f;
+  color: white;
+}
+
+.btn-ghost {
+  background: transparent;
+  color: #282c3f;
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  font-weight: 500;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.btn-ghost:hover {
+  background-color: #f5f5f6;
+}
+
+/* ==================== MODERN CARD STYLES ==================== */
+.card {
+  background-color: white;
+  border: 1px solid #e9e9ed;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+
+.card:hover {
+  box-shadow: 0 4px 12px rgba(40, 44, 63, 0.12);
+}
+
+.card-clean {
+  background-color: white;
+  border-radius: 4px;
+}
+
+.card-elevated {
+  background-color: white;
+  box-shadow: 0 2px 8px rgba(40, 44, 63, 0.08);
+  border-radius: 4px;
+}
+
+/* ==================== INPUT STYLES ==================== */
+.input-field {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1px solid #e9e9ed;
+  border-radius: 4px;
+  transition: all 0.2s;
+  font-size: 14px;
+  color: #282c3f;
+  background-color: white;
+}
+
+.input-field:focus {
+  outline: none;
+  border-color: #ff3f6c;
+  box-shadow: 0 0 0 3px rgba(255, 63, 108, 0.1);
+}
+
+.input-field:hover:not(:focus) {
+  border-color: #d4d5d9;
+}
+
+.input-field::placeholder {
+  color: #94969f;
+}
+
+/* ==================== BADGE STYLES ==================== */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.5rem;
+  border-radius: 2px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.badge-sale {
+  background-color: #ff3f6c;
+  color: white;
+}
+
+.badge-new {
+  background-color: #03a685;
+  color: white;
+}
+
+.badge-eco {
+  background-color: #f5f5f6;
+  color: #03a685;
+  border: 1px solid #03a685;
+}
+
+.badge-discount {
+  background-color: #ff905a;
+  color: white;
+}
+
+/* ==================== UTILITY CLASSES ==================== */
+.text-gradient-primary {
+  background: linear-gradient(135deg, #ff3f6c 0%, #e6395f 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.divider {
+  height: 1px;
+  background-color: #e9e9ed;
+}
+
+/* ==================== SCROLLBAR STYLING ==================== */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f5f5f6;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d4d5d9;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94969f;
+}
+
+/* ==================== ANIMATIONS ==================== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fadeIn 0.3s ease-out;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin 2s linear infinite;
+}
+
+/* ==================== LINK STYLES ==================== */
+a {
+  color: #282c3f;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+a:hover {
+  color: #ff3f6c;
+}
+
+/* ==================== SELECTION ==================== */
+::selection {
+  background-color: #ff3f6c;
+  color: white;
+}
+
+/* ==================== TAP HIGHLIGHT ==================== */
+button,
+a,
+.card {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* ==================== FOCUS VISIBLE ==================== */
+*:focus-visible {
+  outline: 2px solid #ff3f6c;
+  outline-offset: 2px;
+}
